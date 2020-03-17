@@ -6,4 +6,6 @@ Please feel free to send feedback or bug reports.
 
 ## YASS Installation
 
-YASS can be run on AWS services (see [AWS installation](https://github.com/paninski-lab/yass/wiki/Installation---AWS)) or installed and run on a local workstation (see [local install](https://github.com/paninski-lab/yass/wiki/Installation-Local)).
+YASS can be run on AWS services (see [Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)) or installed and run on a local workstation (see [Installation Local](https://github.com/paninski-lab/yass/wiki/Installation-Local)).
+
+
