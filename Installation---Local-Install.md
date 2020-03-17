@@ -1,5 +1,4 @@
 ## YASS - Installation Instructions For Linux (Ubuntu 18.04)
---------------------------------------------------
 
 The instructions below are for installing YASS on Ubuntu.  We strongly recommend using anaconda environment manager. 
 
