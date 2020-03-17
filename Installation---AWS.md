@@ -114,7 +114,7 @@ Examples of downloading spike trains and template files:
 
     `scp -i /home/cat/Downloads/cat_home.pem ubuntu@ec2-34-222-103-23.us-west-2.compute.amazonaws.com:yass/samples/10chan/tmp/final_deconv/deconv_with_updates/templates/* /home/cat/Downloads/`
        
-4. Closing instance of AWS (or will be charged while service instance is open):
+4. Closing instance of AWS (or will be charged while service instance is open):<br>
     • Return to webrowser AWS instance screen <br>
     • click blue box of instance (first column) <br>
     • Actions→ Instance State→ Terminate <br>
