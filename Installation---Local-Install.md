@@ -9,7 +9,7 @@ Installing the master branch:
 https://www.anaconda.com/distribution/
 
 
-1.2 [Optional] Create a conda environment to run yass using python 3.7 (recommended):
+2. [Optional] Create a conda environment to run yass using python 3.7 (recommended):
 
 .. code-block:: shell
 
