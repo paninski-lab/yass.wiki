@@ -1,6 +1,8 @@
 ## YASS Introduction
 
-Yass is an open source, automated spike sorting software developed as a platform for sorting high-firing rate, high-collision, large-spatial extent spikes. It requires NVIDIA GPUs and SSDs and has been extensively tested in the linux operating system.  The YASS manuscript is available on Biorxiv (and is currently in submission):  [https://www.biorxiv.org/](https://www.biorxiv.org/)
+Yass is an open source, automated spike sorting software developed as a platform for sorting high-firing rate, high-collision, large-spatial extent spikes. It requires NVIDIA GPUs and SSDs and has been extensively tested in the linux operating system.  
+
+The YASS manuscript is available on Biorxiv (and is currently in submission):  [https://www.biorxiv.org/](https://www.biorxiv.org/)
 
 Please feel free to send feedback or bug reports.
 
