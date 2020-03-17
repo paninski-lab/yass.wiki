@@ -1,10 +1,10 @@
 The config.yaml file contains several sections.
 
 ## File locations
+`data:`<br>
 
-`    data:`
-      `root_folder: [insert folder location of install]`
-      
+      `root_folder: [insert folder location of install]`<br>
+
       `# recordings filename (must be a binary file), details about the recordings`
       `# are specified in the recordings section`
       `recordings: [insert binary filename]`
@@ -15,7 +15,8 @@ The config.yaml file contains several sections.
       `geometry: [insert name of geometry text file]`
 
 ## Sample rates and # of channels
-`    recordings:`
+`    recordings:`<br>
+
       `# precision of the recording – must be a valid numpy dtype`
       `dtype: int16 [only int16 is supported currently]`
       
@@ -35,7 +36,8 @@ The config.yaml file contains several sections.
       # the full shape of waveforms but longer means slower
       spike_size_ms: 3 [3ms is default]
 
-## Template clustering using 5minutes of data
+## Template clustering using 5minutes of data<br>
+
 `      # chunks to run clustering on (in seconds)`
       `# leave blank to run clustering on entire dataset [not recommended]`
       `clustering_chunk: [0, 300]  # default clustering is run on first 5mins of data`
@@ -45,7 +47,8 @@ The config.yaml file contains several sections.
       `final_deconv_chunk:         # default leave blank`
 
 ## Multi core CPU and GPU processing.
-`    resources:`
+`    resources:`<br>
+
       `# CPU multi-processing flag: 1 = use multiple cores`
       `multi_processing: 1`
       
