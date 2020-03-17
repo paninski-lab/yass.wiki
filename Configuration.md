@@ -38,7 +38,7 @@ The config.yaml file contains several sections.
 
 ## Template clustering using 5minutes of data<br>
 
-`      # chunks to run clustering on (in seconds)`
+      `# chunks to run clustering on (in seconds)`
       `# leave blank to run clustering on entire dataset [not recommended]`
       `clustering_chunk: [0, 300]  # default clustering is run on first 5mins of data`
       
