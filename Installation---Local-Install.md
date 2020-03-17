@@ -4,7 +4,7 @@ The instructions below are for installing YASS on Ubuntu.  We strongly recommend
 
 Installing the master branch:
 
-1.1 [Optional] Download anaconda environment manager (recommended):
+1. [Optional] Download anaconda environment manager (recommended):
 
 https://www.anaconda.com/distribution/
 
