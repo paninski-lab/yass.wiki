@@ -10,11 +10,18 @@ Please feel free to send feedback or bug reports.
 
 Yass depends on GPU-based algorithms at multiple stages of processing.  Accordingly, we currently do not support CPU-only hardware configurations (please see the list of hardware recommendations below).
 
-We recommend using either the AWS services ([Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)) or using a workstation with a minimum of 32GB of CPU-RAM, and a GPU with at least 8GB of GPU-RAM (e.g. 1080Ti, Titan-XP etc.).  
-Workstation CPU-cores can speed up processing at several stages ~linearly with the # of cores (see config.yaml file).  In addition, yass undergoes many IO operations and we strongly recommend using solid-state-drives (SSDs) with at least 5-6 times of free space compared to the size of the dataset.  
+We recommend using either the AWS services ([Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)) or using a workstation with a minimum of 32GB of CPU-RAM, and a GPU with at least 8GB of GPU-RAM. Workstations with several CPU-cores can speed up processing at several stages ~linearly with the # of cores (see config.yaml file).  In addition, yass undergoes many IO operations and we strongly recommend using solid-state-drives (SSDs) with at least 5-6 times of free space compared to the size of the dataset.  
 
 ## YASS Installation
 
 YASS can be run on AWS services (see [Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)) or installed and run on a local workstation (see [Installation Local](https://github.com/paninski-lab/yass/wiki/Installation-Local)).
+
+## YASS Config file parameters
+
+There are several user configurable parameters in the config.yaml file that must be changed for each run.  
+
+## YASS GUI
+
+
 
 
