@@ -35,7 +35,7 @@ YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with
     `    source activate yass`
 
 
-### Cloning and installing YASS python and cuda:
+### Cloning and installing YASS python and cuda code:
 
 4. Clone YASS repository:
 
