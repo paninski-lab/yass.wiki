@@ -12,4 +12,8 @@ to bring up the interface.
 
 [[images/yass_gui.png | width=50]]
 
+3. The GUI allows for the modification of sampling rate, # of channels and neighbouring (local) channels during clustering steps. Once these values are correct, the **`Update config `** button should be pressed to reload the geometry and voltage windows.  Voltage traces in particular should appear correct once the metadata is correctly inserted.
 
+4. YASS can be run from using the **`Run YASS`** button. 
+
+5. The YASS neural networks (NNs) can also be retrained using the **`NN retrain`** button. 
