@@ -1,4 +1,4 @@
-The config.yaml file contains several sections.
+The config.yaml file contains several sections and it can be edited either using a text editor (recommended) or using the YASS GUI (limited changes only).  
 
 ## File locations
 `data:`<br>
