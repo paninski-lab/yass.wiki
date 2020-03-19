@@ -18,15 +18,7 @@ YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with
 
     `export CUDA_HOME=/usr/local/CUDA_TOOLKIT_NAME`
 
-    Or adding them to your ~.bashrc file (this example uses cuda-10.1 toolkit):
-
-`echo 'export PATH=/usr/local/cuda-10.1/bin:${PATH}' >> ~/.bashrc`
-
-`echo 'export LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc `
-
-`echo 'export CUDA_HOME=/usr/local/cuda-10.1' >> ~/.bashrc `
-
-
+    Or adding them to your ~.bashrc file.
 
 ### Installing Anaconda and creating YASS environment:
 
