@@ -11,7 +11,7 @@ YASS can also be installed and run on a local workstation (see [Installation Loc
 
 ## YASS GUI
 
-If YASS is installed on a local machine it can be used via a basic GUI ([GUI](https://github.com/paninski-lab/yass/wiki/GUI).
+If YASS is installed on a local machine it can be used via a basic GUI ([GUI](https://github.com/paninski-lab/yass/wiki/GUI)).
 
 ## YASS Config file parameters
 
