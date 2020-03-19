@@ -18,7 +18,7 @@ If YASS is installed on a local machine it can be used via a basic GUI ([GUI](ht
 
 ## YASS Config file parameters
 
-There are several user configurable parameters in the config.yaml file that must be changed for each run. Please review the [Configguration Wiki](https://github.com/paninski-lab/yass/wiki/Configuration) for more details.
+There are several user configurable parameters in the config.yaml file that must be changed for each run. Please review the [Configuration Wiki](https://github.com/paninski-lab/yass/wiki/Configuration) for more details.
 
 
 
