@@ -5,7 +5,7 @@ Yass is an open source, automated spike sorting software developed as a platform
 
 ## YASS Installation
 
-YASS is available on AWS services as an EC2 insance (see [Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)).
+YASS is available on AWS services as an Amazon Machine Image (AMI) on EC2 instances (see [Installation AWS](https://github.com/paninski-lab/yass/wiki/Installation---AWS)).
 
 YASS can also be installed and run on a local workstation (see [Installation Local](https://github.com/paninski-lab/yass/wiki/Installation-Local)). The local workstation should have a minimum of 16GB of CPU-RAM, and a GPU with at least 6GB of GPU-RAM. In addition, we strongly recommend using solid-state-drives (SSDs) with at least 5-6 times of free space compared to the size of the dataset.  
 
