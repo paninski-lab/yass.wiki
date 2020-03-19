@@ -1,6 +1,6 @@
 ## YASS - Installation Instructions For Linux (Ubuntu 18.04)
 
-The instructions below are for installing YASS on a local workstation or PC running Ubuntu operating system.  Windows and Mac installations should be possible using similar instructions, please contact us if you run into installation issues.
+YASS installation has been tested extensively on workstations running Ubuntu 16.04 or 18.04 with at least one NVIDIA GPU and >16GB of RAM.  Windows and Mac installations should be possible using similar instructions, please contact us if you run into installation issues on those systems.
 
 ### Installing NVIDIA driver and Toolkit:
 
