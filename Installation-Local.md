@@ -66,7 +66,7 @@ YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with
 
     `cd src/gpu_bspline_interp`
 
-    `setup.py install --force`
+    `python setup.py install --force`
 
     `cd ..`
 
