@@ -54,7 +54,7 @@ YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with
 
     `    cd yass`
     
-    `   pip install -e .`
+    `   pip --no-cache-dir install -e .`
 
 
 5.  Install pytorch master branch from conda:
