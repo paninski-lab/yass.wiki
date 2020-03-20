@@ -28,7 +28,7 @@ Newly generated NNs can be used in any other dataset, by entering the full path 
      `# models.`
      `filename: detect.pt  `
 
-     `denoise:`
+    `denoise:`
 
      `# model name, same rule as detect filename`
      `filename: denoise.pt`
