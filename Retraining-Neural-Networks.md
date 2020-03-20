@@ -20,17 +20,17 @@ YASS will generate new NN files and will automatically continue running the enti
 
 Newly generated NNs can be used in any other dataset, by entering the full path of the NNs into the config.yaml file: 
 
-`detect:`
+    `detect:`
 
-`# model name, it can be an absolute path to a model `
-`# (e.g. /path/to/my/model.ckpt) or a name of one of models included in yass `
-`# (e.g. detect.pt). Check /src/yass/assets/nn_models for the list of available`
-`# models.`
-`filename: detect.pt  `
+     `# model name, it can be an absolute path to a model `
+     `# (e.g. /path/to/my/model.ckpt) or a name of one of models included in yass `
+     `# (e.g. detect.pt). Check /src/yass/assets/nn_models for the list of available`
+     `# models.`
+     `filename: detect.pt  `
 
-`denoise:`
+     `denoise:`
 
-`# model name, same rule as detect filename`
-`filename: denoise.pt`
+     `# model name, same rule as detect filename`
+     `filename: denoise.pt`
 
 
