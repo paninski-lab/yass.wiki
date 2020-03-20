@@ -69,11 +69,6 @@ The config.yaml file contains several sections and it can be edited either using
 
 Neural Network training:
 
-`neuralnetwork:`
-
-  `# decide to use nn or not`
-
-  `apply_nn: True`
   `detect:`
 
     `# model name, it can be an absolute path to a model `
