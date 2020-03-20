@@ -70,6 +70,7 @@ The config.yaml file contains several sections and it can be edited either using
 Neural Network training:
 
 `neuralnetwork:`
+
   `# decide to use nn or not`
 
   `apply_nn: True`
@@ -84,12 +85,14 @@ Neural Network training:
     `n_filters: [16, 8, 8] `
 
   `denoise:`
+
     `# model name, same rule as detect filename`
     `filename: denoise.pt`
     `n_filters: [16, 8, 4]`
     `filter_sizes : [5, 11, 21]`
 
   `training:`
+
     `# input spike train file name. It must be a numpy file of an arroay of n x 2.`
     `# n is the number of spikes, the first column is the spike times `
     `# (center of spikes), the second column is the unit id.`
