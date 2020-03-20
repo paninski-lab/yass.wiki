@@ -1,6 +1,6 @@
 ## Introduction
 
-YASS relies on two neural networks (NNs) for detection and denoising.  The default config.yaml file links the NNs to previously trained neural networks which were trained on a 7 channel input (centre channel + 6 neighbouring channels in a hexagonal layout) and acquisition rate of 20,000Hz.  The default NNs can be found in the yass assets directories.
+YASS relies on two neural networks (NNs) for detection and denoising.  The default config.yaml file relies on  NNs previously trained on a specific hexagonal layout containing 7 channels of data (centre channel + 6 neighbouring channels in a hexagonal layout) and an acquisition rate of 20,000Hz.  The default NNs can be found in the yass assets directories.
 
 `yass/src/yass/assets/nn_models/detect.pt`
 
