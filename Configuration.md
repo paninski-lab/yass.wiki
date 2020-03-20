@@ -66,3 +66,30 @@ The config.yaml file contains several sections and it can be edited either using
       
       `# n_sec_chunk for gpu deconvolution; if memory issues arise, decrease value`
       `n_sec_chunk_gpu_deconv: 5`
+
+Neural Network training:
+
+`neuralnetwork:`
+  `# decide to use nn or not`
+  `apply_nn: True`
+  `detect:`
+    `# model name, it can be an absolute path to a model `
+    `# (e.g. /path/to/my/model.ckpt) or a name of one of models included in yass `
+    `# (e.g. detect.pt). Check /src/yass/assets/nn_models for the list of available`
+    `# models.`
+    `filename: detect.pt  `
+    `n_filters: [16, 8, 8] `
+  `denoise:`
+    `# model name, same rule as detect filename`
+    `filename: denoise.pt`
+    `n_filters: [16, 8, 4]`
+    `filter_sizes : [5, 11, 21]`
+  `training:`
+    `# input spike train file name. It must be a numpy file of an arroay of n x 2.`
+    `# n is the number of spikes, the first column is the spike times `
+    `# (center of spikes), the second column is the unit id.`
+    `# if you want to run yass without nn to make spike train, leave it empty`
+    `input_spike_train_filname:`
+    `# temporal length of spike to go into nn`
+    `# leave it empty if not training`
+    `spike_size_ms:`
