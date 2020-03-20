@@ -1,7 +1,7 @@
 The config.yaml file contains several sections and it can be edited either using a text editor (recommended) or using the YASS GUI (limited changes only).  
 
 ## File locations
-`data:`<br>
+  `data:`<br>
 
       `root_folder: [insert folder location of install]`<br>
 
@@ -15,7 +15,7 @@ The config.yaml file contains several sections and it can be edited either using
       `geometry: [insert name of geometry text file]`
 
 ## Sample rates and # of channels
-`    recordings:`<br>
+ `    recordings:`<br>
 
       `# precision of the recording – must be a valid numpy dtype`
       `dtype: int16 [only int16 is supported currently]`
