@@ -6,6 +6,15 @@ YASS relies on two neural networks (NNs) for detection and denoising.  The defau
 
 `yass/src/yass/assets/nn_models/denoise.pt`
 
+## Other Default Neural Networks
+
+The default YASS installation comes with additional neural networks trained on two layouts: neuropixels (385 channels, 30Khz, 3ms spike width, 40um local neighbourhood) and UtahArray (30000Hz, 3ms spike width and 700um neighbourhood). These networks can be added to the config.yaml file from these locations:
+
+`yass/assets/nn_models/NeuroPixels_30000Hz_3ms_40um/`
+
+`yass/assets/nn_models/UtahArray_30000Hz_3ms_700um`
+
+
 ## Retraining Neural Networks
 
 We found that the default NNs are sufficient for most datasets that have an approximately hexagonal pattern. But in many cases the default NNs will not run on novel layouts due to the sampling rate or layout differences.  Additionally, retraining the NNs on novel data and neuron templates could yield and improvement in unit quality.  
