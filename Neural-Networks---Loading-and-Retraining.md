@@ -12,7 +12,7 @@ The default YASS installation comes with additional neural networks trained on t
 
 `yass/assets/nn_models/NeuroPixels_30000Hz_3ms_40um/`
 
-`yass/assets/nn_models/UtahArray_30000Hz_3ms_700um`
+`yass/assets/nn_models/UtahArray_30000Hz_3ms_700um/`
 
 
 ## Retraining Neural Networks
