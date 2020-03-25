@@ -25,7 +25,7 @@ using the YASS GUI (limited changes only).
 ## File locations
   `data:`<br>
 
-      `root_folder: [insert folder location of install]`<br>
+      `root_folder: [insert folder location of install]`
 
       `# recordings filename (must be a binary file), details about the recordings`
       `# are specified in the recordings section`
@@ -37,7 +37,7 @@ using the YASS GUI (limited changes only).
       `geometry: [insert name of geometry text file]`
 
 ## Sample rates and # of channels
- `    recordings:`<br>
+ `    recordings:`
 
       `# precision of the recording – must be a valid numpy dtype`
       `dtype: int16 [only int16 is supported currently]`
