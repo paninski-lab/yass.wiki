@@ -1,4 +1,26 @@
-The config.yaml file contains several sections and it can be edited either using a text editor (recommended) or using the YASS GUI (limited changes only).  
+## Raw Data Format
+
+YASS takes as input 2 files: the raw data file and a 2D geometry file.   The raw input (generally 2-byte integer format, i.e. `'int16'` in python) has column-structure:
+
+`Channel_1 Time_1, Channel_2_Time_1,... Channel_C_Time_t, Channel_C+1_Time_t...`
+
+## Geometry
+
+The geometry file is an ASCII txt file containing the X and Y coordinates of each electrode (in the same order as the raw binary file) with no comma separation:
+
+`-7.350000000000000000e+02 4.500000000000000000e+02`
+
+`-6.750000000000000000e+02 4.500000000000000000e+02`
+
+`-6.150000000000000000e+02 4.500000000000000000e+02`
+
+`...`
+
+
+## Additional Parameters
+
+The config.yaml file contains several sections and it can be edited either using a text editor (recommended) or 
+using the YASS GUI (limited changes only).  
 
 ## File locations
   `data:`<br>
