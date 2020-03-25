@@ -2,7 +2,7 @@
 
 YASS takes as input 2 files: the raw data file and a 2D geometry file.   The raw input (generally 2-byte integer format, i.e. `'int16'` in python) has column-structure:
 
-`Channel_1 Time_1, Channel_2_Time_1,... Channel_C_Time_t, Channel_C+1_Time_t...`
+`Channel_1_Time_1, Channel_2_Time_1,... Channel_C_Time_t, Channel_C+1_Time_t...`
 
 ## Geometry
 
