@@ -10,7 +10,7 @@ YASS can also be installed and run on a local workstation (see [Installation Loc
 
 ## Config file parameters
 
-There are several user configurable parameters in the config.yaml file that must be changed for each run. Please review the [Configuration Wiki](https://github.com/paninski-lab/yass/wiki/Configuration) for more details.
+There are several user configurable parameters in the config.yaml file that must be changed for each run. Please review the [Data Formats and Configuration Wiki](https://github.com/paninski-lab/yass/wiki/Data-Format-and-Configuration-Parameters) for more details.
 
 ## Running YASS
 
