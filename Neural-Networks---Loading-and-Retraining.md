@@ -17,7 +17,7 @@ The default YASS installation comes with additional neural networks trained on t
 
 ## Retraining Neural Networks
 
-We found that the default NNs are sufficient for most datasets that have an approximately hexagonal pattern. But in many cases the default NNs will not run on novel layouts due to the sampling rate or layout differences.  Additionally, retraining the NNs on novel data and neuron templates could yield and improvement in unit quality.  
+We found that the default NNs are sufficient for most datasets that have an approximately hexagonal pattern. But in many cases the default NNs will not run on novel layouts due to the sampling rate or layout differences.  Additionally, retraining the NNs on novel data and neuron templates could yield additional neurons and an improvement in unit quality.  
 
 We provide an automated method for retraining the NNs on novel data and geometries.  During retraining YASS will perform a number of basic clustering steps including: "threshold-based" event detection and clustering of the largest amplitude neurons in your dataset.  It will then use these neuron templates in a  model to generate sufficient data to train the NNs.  The YASS NNs can be retrained using the following command:
 
