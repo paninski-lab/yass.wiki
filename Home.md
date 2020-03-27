@@ -28,7 +28,7 @@ If YASS is installed on a local machine it can be used via a basic GUI ([GUI](ht
 
 ## Retraining Neural Networks
 
-The default YASS NNs can be retrained using an automated interface. For more information please see [Retraining NNs](https://github.com/paninski-lab/yass/wiki/Retraining-Neural-Networks).
+The default YASS NNs can be retrained using an automated interface. For more information please see [Retraining NNs](https://github.com/paninski-lab/yass/wiki/Neural-Networks---Loading-and-Retraining).
 
 
 
