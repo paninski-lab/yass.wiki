@@ -22,7 +22,9 @@ It can also be run from the GUI using the `RUN Yass` button.
 
 ## GUI
 
-If YASS is installed on a local machine it can be used via a basic GUI ([GUI](https://github.com/paninski-lab/yass/wiki/GUI)).
+If YASS is installed on a local machine it can be used via a basic GUI ([GUI](https://github.com/paninski-lab/yass/wiki/GUI)) via the command:
+
+`yass gui`
 
 ## Retraining Neural Networks
 
