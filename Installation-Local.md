@@ -20,6 +20,8 @@ YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with
 
     Or adding them to your ~.bashrc file.
 
+Please note that some installations issues can arise as NVIDIA 410 drivers appear to only work with pytorch 1.3.1 and NVIDIA 440+ with pytorch 1.4.0.
+
 ### Installing Anaconda and creating YASS environment:
 
 1. [Optional] Download anaconda environment manager (recommended): https://www.anaconda.com/distribution/
