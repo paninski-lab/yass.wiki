@@ -51,7 +51,7 @@ Please note that some installations issues can arise as NVIDIA 410 drivers appea
     `   pip --no-cache-dir install -e .`
 
 
-5.  Install pytorch master branch from conda (currently we recommend :
+5.  Install pytorch master branch from conda (we recommend installing pytorch 1.2):
 
     `   conda install pytorch==1.2`
 
