@@ -51,9 +51,9 @@ Please note that some installations issues can arise as NVIDIA 410 drivers appea
     `   pip --no-cache-dir install -e .`
 
 
-5.  Install pytorch master branch from conda:
+5.  Install pytorch master branch from conda (currently we recommend :
 
-    `   conda install pytorch`
+    `   conda install pytorch==1.2`
 
    
 6.  Compile cuda code using default gcc [Note updated CUDA code in Mar/2020]:
