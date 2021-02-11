@@ -5,10 +5,6 @@ If you are having trouble installing yass with the instructions below (due to co
 
 https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130
 
-And then install pytorch from the yass conda environment (it installed pytorch 1.4 in our case).
-
-`conda install pytorch`
-
 ### Preliminary Notes
 
 YASS installation has been tested on workstations running Ubuntu 16.04 or 18.04 with at least one NVIDIA GPU and >16GB of RAM.  Windows and Mac installations should be possible using similar instructions, please contact us if you run into installation issues on those systems.
