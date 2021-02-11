@@ -9,6 +9,13 @@ https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f892871
 
 YASS installation has been tested on workstations running Ubuntu 16.04 or 18.04 with at least one NVIDIA GPU and >16GB of RAM.  Windows and Mac installations should be possible using similar instructions, please contact us if you run into installation issues on those systems.
 
+The basic workflow is:
+- install NVIDIA drivers required for your GPU to work (we assume you have these working already)
+- make conda enviroment and clone yass
+- install yass
+- install pytorch
+- compile CUDA code
+
 ### Installing NVIDIA driver and Toolkit:
 
 YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with other versions.  If you do not have experience installing installed NVIDIA video drivers, we recommend seeking assistance from IT support as  upgrading video drivers may corrupt your Ubuntu installation.
@@ -49,6 +56,10 @@ Please note that some installations issues can arise as NVIDIA 410 drivers appea
 4. Clone YASS repository:
 
     git clone https://github.com/paninski-lab/yass
+
+4.1 Manually install numpy (Optional step to be removed in future versions)
+
+`pip install numpy`
 
 
 5. Install YASS dependencies:
