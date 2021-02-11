@@ -19,15 +19,11 @@ The basic workflow is:
 
 ### 1. Installing Anaconda and creating YASS environment:
 
-1. [Optional] Download anaconda environment manager (recommended): https://www.anaconda.com/distribution/
-
-
-2. [Optional] Create a conda environment to run yass using python 3.7 (recommended):
+1. Create a conda environment to run yass using python 3.7 (recommended):
 
     `    conda create -n yass python=3.7`
 
-
-3. [Optional] Activate conda environment (recommended):
+2. Activate conda environment (recommended):
 
     `    source activate yass`
 
@@ -36,11 +32,11 @@ The basic workflow is:
 
 4. Clone YASS repository:
 
-    git clone https://github.com/paninski-lab/yass
+`    git clone https://github.com/paninski-lab/yass`
 
 4.1 Manually install numpy (Optional step to be removed in future versions)
 
-`pip install numpy`
+    `pip install numpy`
 
 
 5. Install YASS dependencies:
