@@ -5,7 +5,7 @@ If you are having trouble installing yass with the instructions below (due to co
 
 https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130
 
-### Preliminary Notes
+### 0. Preliminary Notes
 
 YASS installation has been tested on workstations running Ubuntu 16.04 or 18.04 with at least one NVIDIA GPU and >16GB of RAM.  Windows and Mac installations should be possible using similar instructions, please contact us if you run into installation issues on those systems.
 
@@ -17,7 +17,7 @@ The basic workflow is:
 - compile CUDA code
 
 
-### Installing Anaconda and creating YASS environment:
+### 1. Installing Anaconda and creating YASS environment:
 
 1. [Optional] Download anaconda environment manager (recommended): https://www.anaconda.com/distribution/
 
@@ -32,7 +32,7 @@ The basic workflow is:
     `    source activate yass`
 
 
-### Cloning and installing YASS python and cuda code:
+### 2. Cloning and installing YASS python and cuda code:
 
 4. Clone YASS repository:
 
@@ -67,6 +67,11 @@ The basic workflow is:
 
     `python setup.py install --force`
 
+7.  Return to main yass directory and reinstall yass to ensure all packages are synced:
+
+`cd ../..`
+
+`pip install .`
 
 Some installation issues may arise if different gcc versions were used for pytorch installation and for cuda code.  
   
