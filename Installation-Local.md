@@ -28,11 +28,11 @@ The basic workflow is:
     `    source activate yass`
 
 
-### 2. Cloning and installing YASS python and cuda code:
+### 2. Cloning and installing YASS python code:
 
 4. Clone YASS repository:
 
-`    git clone https://github.com/paninski-lab/yass`
+    `git clone https://github.com/paninski-lab/yass`
 
 4.1 Manually install numpy (Optional step to be removed in future versions)
 
@@ -50,8 +50,10 @@ The basic workflow is:
 
     `   conda install pytorch==1.2`
 
-   
-6.  Compile cuda code using default gcc [Note updated CUDA code in Mar/2020]:
+
+### 3. Compiling CUDA code:
+
+1.  Compile cuda code using default gcc [Note updated CUDA code in Mar/2020]:
 
     `cd src/gpu_bspline_interp`
 
@@ -65,9 +67,9 @@ The basic workflow is:
 
 7.  Return to main yass directory and reinstall yass to ensure all packages are synced:
 
-`cd ../..`
+     `cd ../..`
 
-`pip install .`
+     `pip install .`
 
 Some installation issues may arise if different gcc versions were used for pytorch installation and for cuda code.  
   
