@@ -16,25 +16,6 @@ The basic workflow is:
 - install pytorch
 - compile CUDA code
 
-### Installing NVIDIA driver and Toolkit:
-
-YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with other versions.  If you do not have experience installing installed NVIDIA video drivers, we recommend seeking assistance from IT support as  upgrading video drivers may corrupt your Ubuntu installation.
-
-1. Install NVIDIA 410+ from NVIDIA:  [https://www.nvidia.com/Download/index.aspx](https://www.nvidia.com/Download/index.aspx)
-
-2. Install Toolkit:  [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
-
-3. [Optional]: some toolkit installations require additional referencing to the cuda-toolkit. These lines can be run at the command line with CUDA_TOOLKIT_NAME replaced by your cuda toolkit version or added to your ./bashrc file:
-
-    `export PATH=/usr/local/CUDA_TOOLKIT_NAME/bin:${PATH}`
-
-    `export LD_LIBRARY_PATH=/usr/local/CUDA_TOOLKIT_NAME/lib64:$LD_LIBRARY_PATH`
-
-    `export CUDA_HOME=/usr/local/CUDA_TOOLKIT_NAME`
-
-    Or adding them to your ~.bashrc file.
-
-Please note that some installations issues can arise as NVIDIA 410 drivers appear to only work with pytorch 1.3.1 and NVIDIA 440+ with pytorch 1.4.0.
 
 ### Installing Anaconda and creating YASS environment:
 
@@ -117,3 +98,23 @@ If yass runs successfully, several files will be generated in your root director
 
 The spike_train.npy file is a 2-column python numpy array containing spiketimes (first column) and cluster/neuron ids (second column). 
  
+
+### Installing NVIDIA driver and Toolkit:
+
+YASS was tested with NVIDIA 410+ drivers and Toolkit 10.0+, but should work with other versions.  If you do not have experience installing installed NVIDIA video drivers, we recommend seeking assistance from IT support as  upgrading video drivers may corrupt your Ubuntu installation.
+
+1. Install NVIDIA 410+ from NVIDIA:  [https://www.nvidia.com/Download/index.aspx](https://www.nvidia.com/Download/index.aspx)
+
+2. Install Toolkit:  [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
+
+3. [Optional]: some toolkit installations require additional referencing to the cuda-toolkit. These lines can be run at the command line with CUDA_TOOLKIT_NAME replaced by your cuda toolkit version or added to your ./bashrc file:
+
+    `export PATH=/usr/local/CUDA_TOOLKIT_NAME/bin:${PATH}`
+
+    `export LD_LIBRARY_PATH=/usr/local/CUDA_TOOLKIT_NAME/lib64:$LD_LIBRARY_PATH`
+
+    `export CUDA_HOME=/usr/local/CUDA_TOOLKIT_NAME`
+
+    Or adding them to your ~.bashrc file.
+
+Please note that some installations issues can arise as NVIDIA 410 drivers appear to only work with pytorch 1.3.1 and NVIDIA 440+ with pytorch 1.4.0.
