@@ -16,7 +16,7 @@ There are several user configurable parameters in the config.yaml file that must
 
 YASS can be run from the command line using the command:
 
-`yass run config.yaml`
+`yass sort config.yaml`
 
 It can also be run from the GUI using the `RUN Yass` button.
 
