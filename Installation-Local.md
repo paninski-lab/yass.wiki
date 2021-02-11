@@ -36,8 +36,7 @@ The basic workflow is:
 
 4.1 Manually install numpy (Optional step to be removed in future versions):
   
-    `pip install numpy`
-
+pip install numpy
 
 5. Install YASS dependencies:
 
