@@ -10,6 +10,7 @@ The basic workflow is:
 - install yass
 - install pytorch
 - compile CUDA code
+- run test
 
 
 ### 1. Installing Anaconda and creating YASS environment:
