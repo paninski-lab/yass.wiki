@@ -29,7 +29,7 @@ The basic workflow is:
 
     `git clone https://github.com/paninski-lab/yass`
 
-4 Manually install numpy (Optional step to be removed in future versions):
+4. Manually install numpy (Optional step to be removed in future versions):
   
     `pip install numpy`
 
